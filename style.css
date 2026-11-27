@@ -1,0 +1,162 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9f7;
+    color: #1e3932;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+    color: #006241 !important;
+    letter-spacing: 1px;
+}
+
+.brand-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #006241;
+    color: white;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #1e3932;
+    margin-left: 12px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #00754a !important;
+}
+
+/* Hero section */
+.hero-section {
+    background-color: #d4e9e2;
+    padding: 70px 0;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    font-weight: bold;
+    color: #006241;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.btn-starbucks {
+    background-color: #006241;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-starbucks:hover {
+    background-color: #004c36;
+    color: white;
+}
+
+/* Promotions */
+.section-title {
+    color: #006241;
+    font-weight: bold;
+}
+
+.promotion-box {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.promotion-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Menu page */
+.menu-header {
+    background-color: #d4e9e2;
+    color: #006241;
+}
+
+.menu-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+}
+
+.menu-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.menu-card .card-title {
+    color: #006241;
+    font-weight: bold;
+}
+
+.category-label {
+    display: inline-block;
+    background-color: #d4e9e2;
+    color: #006241;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    background-color: #006241;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-section {
+        padding: 45px 0;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .promotion-image {
+        height: 230px;
+    }
+}
